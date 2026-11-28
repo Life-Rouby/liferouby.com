@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C &amp; W One Stop Repair Sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Matches the shop's Facebook: red mowers, red-and-white signs, dark canopy. */
+:root{
+  --red:#c8232c; --red-2:#a51c24; --black:#151617; --char:#25272a; --paper:#f6f5f3; --card:#ffffff;
+  --ink:#17181a; --muted:#5b5e63; --line:#e2e2e0;
+  --head:Oswald,"Arial Narrow",Arial,sans-serif; --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body)}
+.mock{position:sticky;top:0;z-index:5;background:#fff4d6;color:#5a4300;font-size:13px;text-align:center;padding:8px 16px;border-bottom:1px solid #e9d28f}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{background:var(--black);color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:12px;flex-wrap:wrap}
+.mini{font-family:var(--head);font-weight:700;font-size:20px;letter-spacing:.02em;text-transform:uppercase}
+.mini span{color:var(--red)}
+.nav a{color:#fff;text-decoration:none;font-weight:600}
+.nav .call{background:var(--red);color:#fff;padding:8px 14px;border-radius:6px}
+.hero{background:var(--red);color:#fff;border-bottom:8px solid var(--black)}
+.hero-in{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;padding-block:48px 56px}
+@media (max-width:760px){.hero-in{grid-template-columns:1fr;gap:24px;justify-items:start;padding-block:32px 40px}}
+.shop{width:clamp(190px,30vw,280px);aspect-ratio:1;border-radius:50%;border:6px solid #fff;box-shadow:0 8px 0 var(--black)}
+.shop img{width:100%;height:100%;display:block;border-radius:50%}
+.copy{display:grid;gap:16px}
+.kicker{font-family:var(--head);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:15px;color:#ffe0e1;margin:0}
+h1{font-family:var(--head);font-weight:700;font-size:clamp(34px,5.6vw,54px);line-height:1.05;margin:0;text-transform:uppercase;text-wrap:balance}
+.lede{font-size:18px;color:#fff0f0;margin:0;max-width:52ch}
+.stars{font-size:15px;color:#fff0f0}.stars b{color:#fff;font-size:20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border-radius:6px;font-weight:700;text-decoration:none}
+.btn.dark{background:var(--black);color:#fff}
+.btn.line{border:2px solid #fff;color:#fff}
+section{padding-block:56px}
+h2{font-family:var(--head);font-weight:700;font-size:32px;margin:0 0 20px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.svc{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--red);border-radius:6px;padding:18px}
+.svc b{display:block;font-size:17px}
+.svc small{display:block;color:var(--muted);margin-top:4px}
+.ph{display:inline-block;background:#f1f1ef;border:1px dashed #a9aaa6;color:#5f605c;border-radius:4px;padding:1px 6px;font-size:.92em;font-weight:400;font-family:var(--body);text-transform:none;letter-spacing:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:720px){.split{grid-template-columns:1fr}}
+.quote{background:var(--card);border-left:5px solid var(--red);border-radius:4px;padding:16px 18px;margin:0 0 12px}
+.photo{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#e6e6e3 0 12px,#efefec 12px 24px);border-radius:6px;display:grid;place-items:center;color:#5f605c;border:1px dashed #a9aaa6;text-align:center;padding:16px}
+.visit{background:var(--char);color:#ecedee}
+.visit h2{color:#fff}
+.visit table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.visit td{padding:10px 0;border-bottom:1px solid #3c3f43}
+.visit td:last-child{text-align:right}
+.visit .muted{color:#b4b7bc;font-size:14px}
+.visit .btn{background:var(--red);color:#fff}
+footer{background:var(--black);color:#9a9da3;font-size:14px;padding-block:24px;border-top:4px solid var(--red)}
+a:focus-visible{outline:3px solid var(--black);outline-offset:2px}
+.top a:focus-visible,.visit a:focus-visible{outline-color:#fff}
+</style>
+</head>
+<body>
+<div class="mock">Sample website design prepared for C &amp; W One Stop Repair. This is a mockup, not the business's official site. Details come from its public Google and Facebook listings.</div>
+
+<div class="top">
+  <div class="wrap nav">
+    <div class="mini">C &amp; W <span>One Stop Repair</span></div>
+    <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+      <a href="#visit">Hours &amp; location</a>
+      <a class="call" href="tel:+18648329222">(864) 832-9222</a>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="shop"><img src="cw-shop.png" alt="The C &amp; W shop on Main Street with red mowers out front" width="480" height="480"></div>
+    <div class="copy">
+      <p class="kicker">Small engine &amp; mower repair · Piedmont, SC</p>
+      <h1>Mower and small engine repair on Main Street</h1>
+      <p class="lede">Tune-ups, new blades and repairs for riding mowers, zero-turns and power equipment. <span class="ph">Your own one-line pitch here</span></p>
+      <div class="stars"><b>4.8 ★</b> from 92 Google reviews</div>
+      <div class="cta">
+        <a class="btn dark" href="tel:+18648329222">Call (864) 832-9222</a>
+        <a class="btn line" href="#visit">Get directions</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>What we do <span class="ph" style="font-size:14px">to confirm with you</span></h2>
+      <div class="grid">
+        <div class="svc"><b>Mower tune-ups</b><small>Spark plugs, oil, filters and a once-over. <span class="ph">Price</span></small></div>
+        <div class="svc"><b>New blades</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Small engine repair</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Pickup &amp; return</b><small><span class="ph">Area and cost</span></small></div>
+        <div class="svc"><b>New Country Clipper mowers</b><small>Ask which model fits your property.</small></div>
+        <div class="svc"><b><span class="ph">Add a service</span></b><small>We fill this list in together so it matches what you actually do.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <h2>What customers say</h2>
+        <p>92 customers have rated the shop 4.8 out of 5 on Google, and friendly staff comes up again and again.</p>
+        <p class="quote"><span class="ph">A review you pick, with the customer's first name</span></p>
+        <p class="quote"><span class="ph">A second review you pick</span></p>
+      </div>
+      <div class="photo">A full-size photo of the shop, or a mower you just finished</div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <div class="wrap split">
+      <div>
+        <h2>Hours</h2>
+        <table>
+          <tr><td>Monday to Friday</td><td>6:00 AM to 3:00 PM</td></tr>
+          <tr><td>Saturday and Sunday</td><td>Closed</td></tr>
+        </table>
+        <p class="muted">Call ahead to drop off or to check on your mower.</p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <p><strong>28 Main St<br>Piedmont, SC 29673</strong></p>
+        <p>Phone: (864) 832-9222<br>Email: cwonestoprepair@gmail.com</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=C+%26+W+One+Stop+Repair+28+Main+St+Piedmont+SC" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">C &amp; W One Stop Repair · 28 Main St, Piedmont, SC · Sample design, not yet published</div></footer>
+</body>
+</html>

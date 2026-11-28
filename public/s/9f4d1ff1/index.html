@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Superior Auto Care Sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@1,800&family=Kaushan+Script&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Matches the shop's own sign and Facebook logo: bright yellow, black outlined italic wordmark,
+   script "Auto Care", silver-gray panel, line-drawn car. */
+:root{
+  --yellow:#ffd000; --yellow-2:#ffe14d; --black:#111214; --char:#1d1f22; --silver:#d9dadc; --silver-2:#eeeff0;
+  --paper:#f6f6f4; --card:#ffffff; --ink:#16181b; --muted:#585c63; --line:#e1e2e4;
+  --wordmark:Kanit,"Arial Black",Arial,sans-serif; --script:"Kaushan Script",cursive;
+  --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body)}
+.mock{position:sticky;top:0;z-index:5;background:#fff4d6;color:#5a4300;font-size:13px;text-align:center;padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid #e9d28f}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* Top bar */
+.top{background:var(--black);color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:12px;flex-wrap:wrap}
+.mini{font-weight:700;font-size:18px;color:var(--yellow)}
+.nav a{color:#fff;text-decoration:none;font-weight:600}
+.nav .call{background:var(--yellow);color:var(--black);padding:8px 14px;border-radius:6px}
+
+/* Hero: yellow field with the sign-style badge */
+.hero{background:var(--yellow);border-bottom:8px solid var(--black)}
+.hero-in{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding-block:48px 56px}
+@media (max-width:820px){.hero-in{grid-template-columns:1fr;gap:28px;padding-block:36px 44px}}
+.badge{border:3px solid var(--black);border-radius:6px;overflow:hidden;box-shadow:6px 6px 0 var(--black);background:var(--silver);line-height:0}
+.badge img{width:100%;height:auto;display:block}
+.word{font-family:var(--wordmark);font-style:italic;font-weight:800;font-size:clamp(44px,9vw,78px);line-height:.95;color:var(--yellow);-webkit-text-stroke:2.5px var(--black);paint-order:stroke fill;text-shadow:3px 3px 0 var(--black);letter-spacing:.01em}
+.script{font-family:var(--script);font-size:clamp(22px,3.6vw,30px);color:var(--char);text-align:right;margin:2px 6% 6px 0}
+.tag{font-family:var(--wordmark);font-style:italic;font-weight:800;font-size:13px;letter-spacing:.03em;color:var(--black);text-transform:uppercase}
+.copy{display:grid;gap:16px}
+h1{font-family:var(--body);font-weight:700;font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0;color:var(--black);text-wrap:balance}
+.lede{font-size:18px;color:#2b2c2e;margin:0;max-width:52ch}
+.stars{font-size:15px;color:#2b2c2e}.stars b{color:var(--black);font-size:20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border-radius:6px;font-weight:700;text-decoration:none}
+.btn.dark{background:var(--black);color:var(--yellow)}
+.btn.line{border:2px solid var(--black);color:var(--black)}
+
+section{padding-block:56px}
+h2{font-family:var(--wordmark);font-style:italic;font-weight:800;font-size:32px;margin:0 0 20px;text-transform:uppercase;letter-spacing:.01em}
+h2 .hl{background:linear-gradient(transparent 58%,var(--yellow) 58%)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.svc{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--yellow);border-radius:6px;padding:18px}
+.svc b{display:block;font-size:17px}
+.svc small{display:block;color:var(--muted);margin-top:4px}
+.ph{display:inline-block;background:#f1f1ef;border:1px dashed #a9aaa6;color:#5f605c;border-radius:4px;padding:1px 6px;font-size:.92em;font-weight:400;font-family:var(--body);font-style:normal;text-transform:none;letter-spacing:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:720px){.split{grid-template-columns:1fr}}
+.quote{background:var(--card);border-left:5px solid var(--yellow);border-radius:4px;padding:16px 18px;margin:0 0 12px}
+.photo{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#e6e6e3 0 12px,#efefec 12px 24px);border-radius:6px;display:grid;place-items:center;color:#5f605c;border:1px dashed #a9aaa6;text-align:center;padding:16px}
+
+.visit{background:var(--char);color:#eceded}
+.visit h2{color:var(--yellow)}
+.visit table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.visit td{padding:10px 0;border-bottom:1px solid #3a3d42}
+.visit td:last-child{text-align:right}
+.visit .muted{color:#b4b7bc;font-size:14px}
+.visit .btn{background:var(--yellow);color:var(--black)}
+footer{background:var(--black);color:#9a9da3;font-size:14px;padding-block:24px;border-top:4px solid var(--yellow)}
+a:focus-visible{outline:3px solid var(--black);outline-offset:2px}
+.visit a:focus-visible,.top a:focus-visible{outline-color:var(--yellow)}
+</style>
+</head>
+<body>
+<div class="mock">Sample website design prepared for Superior Auto Care. This is a mockup, not the business's official site. Details come from its public Google and Facebook listings.</div>
+
+<div class="top">
+  <div class="wrap nav">
+    <div class="mini">Superior Auto Care</div>
+    <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+      <a href="#visit">Hours &amp; location</a>
+      <a class="call" href="tel:+18643061988">(864) 306-1988</a>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="badge">
+      <img src="superior-logo.png" alt="Superior Auto Care logo" width="537" height="288">
+    </div>
+    <div class="copy">
+      <h1>Your auto repair shop on Ross Avenue in Easley</h1>
+      <p class="lede">Repairs, brakes, tires and maintenance for everyday cars and trucks. <span class="ph">Your own one-line pitch here</span></p>
+      <div class="stars"><b>4.8 ★</b> from 95 Google reviews</div>
+      <div class="cta">
+        <a class="btn dark" href="tel:+18643061988">Call (864) 306-1988</a>
+        <a class="btn line" href="#visit">Get directions</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>What we do <span class="ph" style="font-size:14px">to confirm with you</span></h2>
+      <div class="grid">
+        <div class="svc"><b>General repairs</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Brakes</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Tires</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Alternators &amp; belts</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Warranty repairs</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b><span class="ph">Add a service</span></b><small>We fill this list in together so it matches what you actually do.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <h2>What customers say</h2>
+        <p>95 customers have rated the shop 4.8 out of 5 on Google, and fair pricing comes up again and again.</p>
+        <p class="quote"><span class="ph">A review you pick, with the customer's first name</span></p>
+        <p class="quote"><span class="ph">A second review you pick</span></p>
+      </div>
+      <div class="photo">Photo of your shop: the blue building on Ross Ave with your sign</div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <div class="wrap split">
+      <div>
+        <h2>Hours</h2>
+        <table>
+          <tr><td>Monday to Friday</td><td>8:30 AM to 6:00 PM</td></tr>
+          <tr><td>Saturday and Sunday</td><td>Closed</td></tr>
+        </table>
+        <p class="muted">Call ahead to book or to check on your car.</p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <p><strong>410 Ross Ave<br>Easley, SC 29640</strong></p>
+        <p>Phone: (864) 306-1988<br>Email: easleyautocare@gmail.com</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Superior+Auto+Care+410+Ross+Ave+Easley+SC" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Superior Auto Care · 410 Ross Ave, Easley, SC · Sample design, not yet published</div></footer>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cater's Automotive Sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Matches the shop's Facebook logo: hand-drawn orange beard, black shades, white paper. */
+:root{
+  --orange:#e39a4f; --orange-2:#c97a2c; --black:#141414; --char:#222120; --paper:#faf7f2; --card:#ffffff;
+  --ink:#1a1a1a; --muted:#5d5a55; --line:#e7e1d8;
+  --marker:"Permanent Marker","Comic Sans MS",cursive; --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body)}
+.mock{position:sticky;top:0;z-index:5;background:#fff4d6;color:#5a4300;font-size:13px;text-align:center;padding:8px 16px;border-bottom:1px solid #e9d28f}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{background:var(--black);color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:12px;flex-wrap:wrap}
+.mini{font-family:var(--marker);font-size:20px;color:var(--orange)}
+.nav a{color:#fff;text-decoration:none;font-weight:600}
+.nav .call{background:var(--orange);color:var(--black);padding:8px 14px;border-radius:6px}
+.hero{background:var(--char);color:#f3efe8;border-bottom:8px solid var(--orange)}
+.hero-in{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;padding-block:48px 56px}
+@media (max-width:760px){.hero-in{grid-template-columns:1fr;gap:24px;justify-items:start;padding-block:32px 40px}}
+.logo{width:clamp(180px,28vw,260px);aspect-ratio:1;border-radius:50%;background:#fff;border:5px solid var(--orange);box-shadow:0 0 0 6px var(--char),0 0 0 9px #3a3835}
+.logo img{width:100%;height:100%;display:block;border-radius:50%}
+.copy{display:grid;gap:16px}
+h1{font-family:var(--marker);font-weight:400;font-size:clamp(32px,5.4vw,50px);line-height:1.1;margin:0;color:#fff;text-wrap:balance}
+h1 span{color:var(--orange)}
+.lede{font-size:18px;color:#d9d4cb;margin:0;max-width:52ch}
+.stars{font-size:15px;color:#d9d4cb}.stars b{color:var(--orange);font-size:20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border-radius:6px;font-weight:700;text-decoration:none}
+.btn.main{background:var(--orange);color:var(--black)}
+.btn.line{border:2px solid #f3efe8;color:#f3efe8}
+section{padding-block:56px}
+h2{font-family:var(--marker);font-weight:400;font-size:32px;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.svc{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:6px;padding:18px}
+.svc b{display:block;font-size:17px}
+.svc small{display:block;color:var(--muted);margin-top:4px}
+.ph{display:inline-block;background:#f1efeb;border:1px dashed #a9a59e;color:#5f5c56;border-radius:4px;padding:1px 6px;font-size:.92em;font-weight:400;font-family:var(--body)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:720px){.split{grid-template-columns:1fr}}
+.quote{background:var(--card);border-left:5px solid var(--orange);border-radius:4px;padding:16px 18px;margin:0 0 12px}
+.photo{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#e8e4dd 0 12px,#f0ece6 12px 24px);border-radius:6px;display:grid;place-items:center;color:#5f5c56;border:1px dashed #a9a59e;text-align:center;padding:16px}
+.visit{background:var(--black);color:#ecebe8}
+.visit h2{color:var(--orange)}
+.visit table{width:100%;border-collapse:collapse}
+.visit td{padding:10px 0;border-bottom:1px solid #3a3835}
+.visit td:last-child{text-align:right}
+.visit .muted{color:#b3afa8;font-size:14px}
+.visit .btn{background:var(--orange);color:var(--black)}
+footer{background:var(--char);color:#a29e97;font-size:14px;padding-block:24px;border-top:4px solid var(--orange)}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="mock">Sample website design prepared for Cater's Automotive Repair Service. This is a mockup, not the business's official site. Details come from its public Google and Facebook listings.</div>
+
+<div class="top">
+  <div class="wrap nav">
+    <div class="mini">Cater's Automotive</div>
+    <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+      <a href="#visit">Hours &amp; location</a>
+      <a class="call" href="tel:+18648737495">(864) 873-7495</a>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="logo"><img src="caters-logo.png" alt="Cater's Automotive logo" width="480" height="480"></div>
+    <div class="copy">
+      <h1>Your auto repair shop on <span>South Oak Street</span> in Seneca</h1>
+      <p class="lede">Repairs and maintenance for everyday cars and trucks, from starters to flat tires. <span class="ph">Your own one-line pitch here</span></p>
+      <div class="stars"><b>4.8 ★</b> from 75 Google reviews</div>
+      <div class="cta">
+        <a class="btn main" href="tel:+18648737495">Call (864) 873-7495</a>
+        <a class="btn line" href="#visit">Get directions</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>What we do <span class="ph" style="font-size:14px">to confirm with you</span></h2>
+      <div class="grid">
+        <div class="svc"><b>General repairs</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Starters &amp; electrical</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Tire plugs &amp; flats</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Maintenance</b><small><span class="ph">Details or price</span></small></div>
+        <div class="svc"><b>Classic cars</b><small><span class="ph">If you work on them</span></small></div>
+        <div class="svc"><b><span class="ph">Add a service</span></b><small>We fill this list in together so it matches what you actually do.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <h2>What customers say</h2>
+        <p>75 customers have rated the shop 4.8 out of 5 on Google, and they often mention friendly, helpful staff.</p>
+        <p class="quote"><span class="ph">A review you pick, with the customer's first name</span></p>
+        <p class="quote"><span class="ph">A second review you pick</span></p>
+      </div>
+      <div class="photo">Photo of your shop or a car you're proud of</div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <div class="wrap split">
+      <div>
+        <h2>Hours</h2>
+        <table>
+          <tr><td>Monday to Friday</td><td><span class="ph">Your hours</span></td></tr>
+          <tr><td>Saturday</td><td><span class="ph">Your hours</span></td></tr>
+          <tr><td>Sunday</td><td><span class="ph">Your hours</span></td></tr>
+        </table>
+        <p class="muted">Call ahead to book or to check on your car.</p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <p><strong>402 S Oak St<br>Seneca, SC 29678</strong></p>
+        <p>Phone: (864) 873-7495<br>Email: hotrodcater@gmail.com</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Cater%27s+Automotive+Repair+Service+402+S+Oak+St+Seneca+SC" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Cater's Automotive Repair Service · 402 S Oak St, Seneca, SC · Sample design, not yet published</div></footer>
+</body>
+</html>
