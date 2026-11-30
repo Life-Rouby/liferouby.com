@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tuning Point Sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Matches the shop's Facebook: black serif logo with an arrow, green-framed sign on light gray. */
+:root{
+  --green:#1d5a2b; --green-2:#164622; --black:#141414; --paper:#f3f3f1; --card:#ffffff;
+  --ink:#161616; --muted:#5a5d59; --line:#dcdddb; --mint:#e7efe8;
+  --head:"Libre Baskerville",Georgia,serif; --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:17px/1.6 var(--body)}
+.mock{position:sticky;top:0;z-index:5;background:#fff4d6;color:#5a4300;font-size:13px;text-align:center;padding:8px 16px;border-bottom:1px solid #e9d28f}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:12px;flex-wrap:wrap}
+.mini{font-family:var(--head);font-size:19px;text-transform:uppercase;letter-spacing:.02em}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600}
+.nav .call{background:var(--green);color:#fff;padding:8px 14px;border-radius:6px}
+.hero{background:var(--paper)}
+.sign{margin-block:32px 0;background:#f7f7f6;border:10px solid var(--green);border-radius:10px;padding:40px clamp(18px,5vw,56px);display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+@media (max-width:760px){.sign{grid-template-columns:1fr;gap:24px;padding:28px 20px}}
+.logo{width:clamp(180px,26vw,250px);aspect-ratio:1;border-radius:50%;background:#fff;border:3px solid var(--black);display:grid;place-content:center;justify-items:center;gap:6px;padding:20px}
+.logo b{font-family:var(--head);font-size:clamp(28px,4vw,38px);line-height:.95;text-align:center;text-transform:uppercase}
+.logo svg{width:80%;height:auto}
+.copy{display:grid;gap:14px}
+.kicker{font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:14px;color:var(--green);margin:0}
+h1{font-family:var(--head);font-size:clamp(30px,4.6vw,46px);line-height:1.12;margin:0;text-wrap:balance}
+.lede{font-size:19px;color:#333;margin:0;max-width:52ch}
+.stars{font-size:16px;color:var(--muted)}.stars b{color:var(--ink);font-size:20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border-radius:6px;font-weight:700;text-decoration:none}
+.btn.go{background:var(--green);color:#fff}
+.btn.line{border:2px solid var(--black);color:var(--black)}
+section{padding-block:56px}
+h2{font-family:var(--head);font-size:28px;margin:0 0 20px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:760px){.trio{grid-template-columns:1fr}}
+.svc{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--green);border-radius:6px;padding:20px}
+.svc b{display:block;font-family:var(--head);font-size:20px;margin-bottom:6px}
+.svc ul{margin:0;padding-left:18px;color:var(--muted)}
+.ph{display:inline-block;background:#f1f1ef;border:1px dashed #a9aaa6;color:#5f605c;border-radius:4px;padding:1px 6px;font-size:.9em;font-weight:400;font-family:var(--body)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:720px){.split{grid-template-columns:1fr}}
+.quote{background:var(--card);border-left:5px solid var(--green);border-radius:4px;padding:16px 18px;margin:0 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.tags li{background:var(--mint);color:var(--green-2);border-radius:999px;padding:4px 12px;font-weight:600;font-size:15px}
+.photo{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#e6e6e3 0 12px,#efefec 12px 24px);border-radius:6px;display:grid;place-items:center;color:#5f605c;border:1px dashed #a9aaa6;text-align:center;padding:16px}
+.visit{background:var(--green-2);color:#e9f0ea}
+.visit h2{color:#fff}
+.visit table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.visit td{padding:10px 0;border-bottom:1px solid #2f6a3c}
+.visit td:last-child{text-align:right}
+.visit .muted{color:#b9cdbd;font-size:15px}
+.visit .btn{background:#fff;color:var(--green-2)}
+footer{background:var(--black);color:#9a9c98;font-size:14px;padding-block:24px}
+a:focus-visible{outline:3px solid var(--black);outline-offset:2px}
+.visit a:focus-visible{outline-color:#fff}
+</style>
+</head>
+<body>
+<div class="mock">Sample website design prepared for Tuning Point. This is a mockup, not the business's official site. Details come from its public Google and Facebook listings.</div>
+
+<div class="top">
+  <div class="wrap nav">
+    <div class="mini">Tuning Point</div>
+    <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+      <a href="#visit">Hours &amp; location</a>
+      <a class="call" href="tel:+12698762000">(269) 876-2000</a>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="sign">
+      <div class="logo" aria-label="Tuning Point logo">
+        <b>Tuning<br>Point</b>
+        <svg viewBox="0 0 160 40" aria-hidden="true"><path d="M4 14h112V3l40 17-40 17V26H4z" fill="#141414"/></svg>
+      </div>
+      <div class="copy">
+        <p class="kicker">Small engines · Welding · Locksmith · Pickens, SC</p>
+        <h1>Small engine repair, welding and locksmith work in Pickens</h1>
+        <p class="lede">Mowers, tillers, four-wheelers and other power equipment, plus welding and lock jobs, from one shop. <span class="ph">Your own one-line pitch here</span></p>
+        <div class="stars"><b>4.9 ★</b> from 63 Google reviews</div>
+        <div class="cta">
+          <a class="btn go" href="tel:+12698762000">Call (269) 876-2000</a>
+          <a class="btn line" href="#visit">Get directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>What we do <span class="ph" style="font-size:14px">to confirm with you</span></h2>
+      <div class="trio">
+        <div class="svc"><b>Small engine repair</b>
+          <ul><li>Riding and push mowers</li><li>Tillers and four-wheelers</li><li><span class="ph">Other equipment you work on</span></li></ul></div>
+        <div class="svc"><b>Welding</b>
+          <ul><li><span class="ph">Types of welding jobs</span></li><li><span class="ph">Shop or on-site</span></li></ul></div>
+        <div class="svc"><b>Locksmith</b>
+          <ul><li><span class="ph">Lockouts, rekeys or keys cut</span></li><li><span class="ph">Home, car or both</span></li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <h2>What customers say</h2>
+        <p>63 customers have rated Tuning Point 4.9 out of 5 on Google. These come up most:</p>
+        <ul class="tags"><li>Fair pricing</li><li>Riding mower repair</li><li>Four-wheeler repair</li><li>Tiller repair</li></ul>
+        <p class="quote"><span class="ph">A review you pick, with the customer's first name</span></p>
+        <p class="quote"><span class="ph">A second review you pick</span></p>
+      </div>
+      <div class="photo">A photo of the shop, or a mower you just got running again</div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <div class="wrap split">
+      <div>
+        <h2>Hours</h2>
+        <table>
+          <tr><td>Monday to Thursday</td><td>8:00 AM to 5:00 PM</td></tr>
+          <tr><td>Friday and Saturday</td><td>Closed</td></tr>
+          <tr><td>Sunday</td><td>12:00 PM to 5:00 PM</td></tr>
+        </table>
+        <p class="muted">Call ahead to drop off or to check on your equipment.</p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <p><strong>351 Amberwood Rd<br>Pickens, SC 29671</strong></p>
+        <p>Phone: (269) 876-2000<br>Email: trubeyjeff@gmail.com</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Tuning+Point+351+Amberwood+Rd+Pickens+SC" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Tuning Point · Pickens, SC · Sample design, not yet published</div></footer>
+</body>
+</html>
