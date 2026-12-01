@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lands Tree Care Sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Matches the business card: charcoal gray with orange and lime-green lettering. */
+:root{
+  --dark:#24272b; --dark2:#2e3237; --hero2:#3d434a; --acc:#f07a1a; --acc2:#c95f0b; --acctext:#9fd63a; --onacc:#1b1d20; --ring:#f07a1a;
+  --paper:#f4f4f1; --card:#ffffff; --ink:#15171a; --muted:#5a5f66; --line:#dcddd8;
+  --head:Oswald,"Arial Narrow",Impact,sans-serif; --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body)}
+.mock{position:sticky;top:0;z-index:5;background:#fff4d6;color:#5a4300;font-size:13px;text-align:center;padding:8px 16px;border-bottom:1px solid #e9d28f}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{background:var(--dark);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:12px;flex-wrap:wrap}
+.mini{font-family:var(--head);font-size:24px;line-height:1.1;color:#fff}
+.mini span{color:var(--acctext)}
+.nav a{color:#fff;text-decoration:none;font-weight:600}
+.nav .call{background:var(--acc);color:var(--onacc);padding:8px 14px;border-radius:8px}
+.hero{background:radial-gradient(ellipse at 20% 30%,var(--hero2) 0%,var(--dark) 62%);color:#fff;border-bottom:6px solid var(--acc)}
+.hero-in{display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center;padding-block:48px 56px}
+@media (max-width:760px){.hero-in{grid-template-columns:1fr;gap:24px;justify-items:start;padding-block:32px 40px}}
+.badge{width:clamp(200px,30vw,290px);aspect-ratio:1;border-radius:50%;border:5px solid #fff;box-shadow:0 0 0 6px var(--ring);background:#fff}
+.badge img{width:100%;height:100%;display:block;border-radius:50%}
+.copy{display:grid;gap:16px}
+.live{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);color:#fff;border:1px solid var(--acctext);border-radius:999px;padding:4px 12px;font-weight:600;font-size:14px;width:max-content;max-width:100%}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--acctext);flex:none}
+h1{font-family:var(--head);font-weight:700;font-size:clamp(38px,6vw,60px);line-height:1.02;margin:0;text-wrap:balance}
+.lede{font-size:18px;color:rgba(255,255,255,.82);margin:0;max-width:52ch}
+.stars{font-size:15px;color:rgba(255,255,255,.82)}.stars b{color:#fff;font-size:20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border-radius:8px;font-weight:700;text-decoration:none}
+.btn.go{background:var(--acc);color:var(--onacc)}
+.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}
+section{padding-block:56px}
+h2{font-family:var(--head);font-weight:600;font-size:34px;line-height:1.1;margin:0 0 16px;color:var(--dark)}
+.note{color:var(--muted);margin:-6px 0 20px}
+.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.svc{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--acc);border-radius:8px;padding:16px 18px}
+.svc b{display:block;font-size:17px;margin-bottom:4px}
+.svc p{margin:0;color:var(--muted);font-size:15px}
+.ph{display:inline-block;background:#f1f1ef;border:1px dashed #a9aaa6;color:#5f605c;border-radius:4px;padding:1px 6px;font-size:.92em;font-weight:400;font-family:var(--body);letter-spacing:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:720px){.split{grid-template-columns:1fr}}
+.quote{background:var(--card);border-left:5px solid var(--acc);border-radius:4px;padding:16px 18px;margin:0 0 12px}
+.photo{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#e3e6e8 0 12px,#eceff1 12px 24px);border-radius:8px;display:grid;place-items:center;color:#5f605c;border:1px dashed #a9aaa6;text-align:center;padding:16px}
+.area{background:var(--dark2);color:rgba(255,255,255,.86)}
+.area h2{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px;padding:0;list-style:none}
+.chips li{border:1px solid var(--acctext);color:#fff;border-radius:999px;padding:6px 14px;font-weight:600}
+.area .muted{color:rgba(255,255,255,.66);font-size:14px}
+.area .btn{background:var(--acc);color:var(--onacc)}
+footer{background:var(--dark);color:rgba(255,255,255,.6);font-size:14px;padding-block:24px;border-top:4px solid var(--acc)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="mock">Sample website design prepared for Lands Tree Care. This is a mockup, not the business's official site. Details come from its public Google and Facebook listings.</div>
+
+<div class="top">
+  <div class="wrap nav">
+    <div class="mini">Lands <span>Tree Care</span></div>
+    <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+      <a href="#services">Services</a>
+      <a class="call" href="tel:+18648444125">(864) 844-4125</a>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="badge"><img src="/lands-tree/lands-tree-logo.png" alt="Lands Tree Care profile picture: the owner in a hard hat" width="480" height="480"></div>
+    <div class="copy">
+      <span class="live"><i></i>Free estimates</span>
+      <h1>Tree removal, stump grinding and land clearing in Anderson</h1>
+      <p class="lede">Tree removal and cutting, pruning, forestry mulching, lot clearing and stump grinding. Call for a free estimate. <span class="ph">Your own one-line pitch here</span></p>
+      <div class="stars"><b>5.0 ★</b> from 32 Google reviews</div>
+      <div class="cta">
+        <a class="btn go" href="tel:+18648444125">Call for a free estimate</a>
+        <a class="btn line" href="#services">See services</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="services">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="note">From your Facebook page and business card. <span class="ph">Prices or "free estimate" to confirm with you</span></p>
+      <div class="svcs">
+        <div class="svc"><b>Tree removal and cutting</b><p>Dead, leaning or unwanted trees taken down safely.</p></div>
+        <div class="svc"><b>Tree pruning</b><p>Trimming to keep trees healthy and clear of roofs and lines.</p></div>
+        <div class="svc"><b>Stump grinding</b><p>Stumps ground down so the yard is usable again.</p></div>
+        <div class="svc"><b>Forestry mulching</b><p>Overgrowth and brush mulched in place.</p></div>
+        <div class="svc"><b>Land and lot clearing</b><p>Lots cleared for building, pasture or a fresh start.</p></div>
+        <div class="svc"><b>Brush control</b><p>Thick brush and undergrowth knocked back.</p></div>
+        <div class="svc"><b>Demolition</b><p>Small structures taken down and hauled off.</p></div>
+        <div class="svc"><b>Excavation and light grading</b><p>Ground shaped and leveled for the next step.</p></div>
+        <div class="svc"><b>Drainage</b><p>Water moved away from where it pools.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <h2>What customers say</h2>
+        <p>Lands Tree Care averages 5.0 stars across 32 Google reviews, and 98% of Facebook reviewers recommend it.</p>
+        <p class="quote"><span class="ph">A review you pick, with the customer's first name</span></p>
+        <p class="quote"><span class="ph">A second review you pick</span></p>
+      </div>
+      <div class="photo">A before-and-after photo from a job</div>
+    </div>
+  </section>
+
+  <section class="area">
+    <div class="wrap split">
+      <div>
+        <h2>Where we work</h2>
+        <ul class="chips"><li>Anderson</li><li>Anderson County</li></ul>
+        <p class="muted">Based at 2711 Linmar Circle, Anderson. <span class="ph">Towns you cover</span></p>
+      </div>
+      <div>
+        <h2>Get a free estimate</h2>
+        <p>Phone: (864) 844-4125<br><span class="ph">Second number from your card: (864) 225-0325, keep or drop</span><br>Email: landstreecare@yahoo.com</p>
+        <a class="btn" href="tel:+18648444125">Call now</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Lands Tree Care · Anderson, SC · Sample design, not yet published</div></footer>
+</body>
+</html>
